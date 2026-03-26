@@ -1,0 +1,13 @@
+name: translatory
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - biopython=1.86
+  - blast=2.17.0
+  - clustalw=2.1
+  - gblocks=0.91b
+  - mafft=7.526
+  - muscle=5.3
+  - t-coffee=12.00.7fb08c2
