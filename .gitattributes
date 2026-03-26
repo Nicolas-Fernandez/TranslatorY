@@ -1,0 +1,9 @@
+*.smk linguist-language=Python
+Snakefile linguist-language=Python
+*.fasta filter=lfs diff=lfs merge=lfs -text
+*.fai filter=lfs diff=lfs merge=lfs -text
+*.fastq filter=lfs diff=lfs merge=lfs -text
+*.fastq.gz filter=lfs diff=lfs merge=lfs -text
+*.sam filter=lfs diff=lfs merge=lfs -text
+*.bam filter=lfs diff=lfs merge=lfs -text
+*.vcf filter=lfs diff=lfs merge=lfs -text

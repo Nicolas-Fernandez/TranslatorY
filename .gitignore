@@ -1,0 +1,17 @@
+
+# Ignore backup copies files
+*~
+
+# Ignore stale lock files 
+\#*#
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore temp and touch files
+*.temp
+*.done
+
+# Ignore .pyc
+__pycache__
