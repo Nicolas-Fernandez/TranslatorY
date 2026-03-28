@@ -18,7 +18,7 @@ from Bio.Seq import Seq
 from Bio.SeqRecord import SeqRecord
 from Bio.Data import CodonTable
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 
 def setup_custom_codon_tables():
     """

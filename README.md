@@ -8,10 +8,10 @@
 
 ```shell
 # Create a new conda environment containing TranslatorY and dependencies
-conda create -n translatory_v.1.0.0 -c conda-forge -c bioconda translatory --yes
+conda create -n translatory -c conda-forge -c bioconda translatory --yes
 
 # Activate the environment
-conda activate translatory__v.1.0.0
+conda activate translatory
 
 # Display the help menu and verify the version
 translatory --help
@@ -28,6 +28,7 @@ Multiple alignment of nucleotide sequences guided by amino acid translations.
 
 options:
   -h, --help            show this help message and exit
+  -v, --version         show program's version number and exit
   -i, --input INPUT     Input nucleotide FASTA file
   -o, --output OUTPUT   Output files prefix
   -p, --program {muscle,mafft,clustalw,t_coffee,prank}
