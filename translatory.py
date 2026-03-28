@@ -76,6 +76,9 @@ Available genetic codes (-c):
         usage="\n  %(prog)s [-h] -i INPUT [-o OUTPUT] [-p {muscle,mafft,clustalw,t_coffee,prank}] [-c CODE] [-g] [-b]"
     )
 
+    # Add the version argument using the native 'version' action to bypass required arguments
+    parser.add_argument('-v', '--version', action='version', version='%(prog)s 1.0.0')
+
     parser.add_argument('-i', '--input', required=True, help="Input nucleotide FASTA file")
     parser.add_argument('-o', '--output', default="translatorY_res", help="Output files prefix")
     parser.add_argument('-p', '--program', default="mafft", choices=['muscle', 'mafft', 'clustalw', 't_coffee', 'prank'], help="Alignment program")
