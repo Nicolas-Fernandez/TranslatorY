@@ -18,6 +18,7 @@ from Bio.Seq import Seq
 from Bio.SeqRecord import SeqRecord
 from Bio.Data import CodonTable
 
+__version__ = "1.0.0"
 
 def setup_custom_codon_tables():
     """
@@ -77,7 +78,7 @@ Available genetic codes (-c):
     )
 
     # Add the version argument using the native 'version' action to bypass required arguments
-    parser.add_argument('-v', '--version', action='version', version='%(prog)s 1.0.0')
+    parser.add_argument('-v', '--version', action='version', version=f'%(prog)s {__version__}')
 
     parser.add_argument('-i', '--input', required=True, help="Input nucleotide FASTA file")
     parser.add_argument('-o', '--output', default="translatorY_res", help="Output files prefix")
