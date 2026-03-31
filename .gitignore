@@ -1,8 +1,9 @@
+# .gitignore
 
 # Ignore backup copies files
 *~
 
-# Ignore stale lock files 
+# Ignore state lock files 
 \#*#
 
 # Ignore system files
