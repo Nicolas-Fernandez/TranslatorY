@@ -2,6 +2,11 @@
 ## TranslatorY - pYthon successor to TranslatorX.
 ### Multiple alignment of nucleotide sequences guided by amino acid translations.
 
+[![CI](https://github.com/Nicolas-Fernandez/TranslatorY/actions/workflows/ci.yml/badge.svg)](https://github.com/Nicolas-Fernandez/TranslatorY/actions/workflows/ci.yml)
+[![Bioconda](https://img.shields.io/conda/vn/bioconda/translatory.svg?color=green)](https://bioconda.github.io/recipes/translatory/README.html)
+[![Bioconda Downloads](https://img.shields.io/conda/dn/bioconda/translatory.svg?label=Bioconda%20downloads)](https://bioconda.github.io/recipes/translatory/README.html)
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](LICENSE)
+
 ## *TranslatorY* _(python version - Nicolas FERNANDEZ NUÑEZ - 2026)_
 
 ### ~ Instalation
@@ -69,6 +74,28 @@ Available genetic codes (-c):
 - **Enhanced Portability**: Dynamically relies on the system's environment $PATH for external aligners, eliminating brittle hardcoded absolute paths.
 - **Input Sanitization**: Automatically strips pre-existing gaps and whitespaces from input sequences to prevent reading-frame calculation crashes and translation errors.
 - **Explicit Aligner Selection**: Robustly accepts full program names via strict command-line arguments, fixing legacy regex parsing bugs.
+
+
+### ~ Development & Testing
+
+TranslatorY includes an automated test suite powered by `pytest`. To run tests locally:
+
+```shell
+# Clone the repository
+git clone https://github.com/Nicolas-Fernandez/TranslatorY.git
+cd TranslatorY
+
+# Install development dependencies
+pip install pytest pytest-cov
+
+# Run all tests
+pytest -v tests/
+
+# Run tests with code coverage report
+pytest -v --cov=translatory --cov-report=term-missing tests/
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines and development workflow.
 
 
 ## TranslatorX _(perl version - Federico ABASCAL - 2010)_

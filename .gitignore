@@ -14,5 +14,9 @@ Thumbs.db
 *.temp
 *.done
 
-# Ignore .pyc
-__pycache__
+# Ignore Python byte-code and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
